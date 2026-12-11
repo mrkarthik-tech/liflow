@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0d0d0f;
+    color: #f5f5f7;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0d0d0f;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #27272d;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a3a44;
+  }
+}
+
+.bento-card {
+  @apply bg-[#18181C] rounded-3xl border border-white/[0.06] transition-all duration-200;
+}
+
+.bento-card-hover {
+  @apply bento-card hover:bg-[#1E1E24] hover:border-white/[0.1];
+}
+
+.pastel-lilac {
+  @apply bg-[#E5C6F6] text-[#141417] rounded-3xl;
+}
+
+.pastel-periwinkle {
+  @apply bg-[#C6D8F6] text-[#141417] rounded-3xl;
+}
+
+.pill-btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full font-medium transition-all duration-150 active:scale-[0.98];
+}
